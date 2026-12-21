@@ -18,6 +18,7 @@ from .oligospec import draw_spec_cli, validate_pool_cli
 from .run_panel import run_panel_cli
 from .screen import screen
 from .select_targets import suggest_targets
+from .testsuite import test_suite
 from .utils._alignment import bowtie_build
 from .utils.logging import setup_logging
 
@@ -144,6 +145,7 @@ main.add_command(check_manifest_cli)
 main.add_command(suggest_targets)
 main.add_command(validate_pool_cli)
 main.add_command(draw_spec_cli)
+main.add_command(test_suite)
 
 
 if __name__ == "__main__":

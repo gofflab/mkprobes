@@ -24,6 +24,10 @@ made?), `hash` (codebook identity), `transcripts` (one-off transcript lookup),
 `validate-pool` (check an assembled pool against the {doc}`seqspec`, before you
 order it) and `draw-spec` (draw the construct).
 
+Outside the main sequence: `test-suite init` and `test-suite order` build a
+small, directly orderable probe set for working out the assay in a new
+species. See {doc}`../workflows/test_suite`.
+
 ## Things worth knowing before you read the list
 
 **`--debug` goes before the command name.** It is an option on `mkprobes`

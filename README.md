@@ -20,6 +20,11 @@ Start with [Getting started](https://www.gofflab.org/mkprobes/getting_started.ht
 which walks through all of it. `mkprobes --help` prints the same order, and
 every command takes `--help`.
 
+For the first experiments in a new species, `mkprobes test-suite` builds a
+handful of single-bit targets as IDT oPools with their readout probes, ready
+to use without amplification. See
+[Order a test suite](https://www.gofflab.org/mkprobes/workflows/test_suite.html).
+
 ## Provenance
 
 This repository was extracted from

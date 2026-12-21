@@ -69,6 +69,7 @@ workflows/order_your_oligos
 :caption: Going further
 
 workflows/solar_new_species
+workflows/test_suite
 workflows/assay_and_under_the_hood
 workflows/dataflow_map
 ```

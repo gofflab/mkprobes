@@ -182,6 +182,12 @@ mkprobes assemble manifest.json gen --skip-repeatmasker     # or skip it explici
 Everything else — manifest fields, `short` triage, outputs — is
 {doc}`order_your_oligos`.
 
+## Before the full panel: a test suite
+
+Once the dataset exists, a small set of single-bit targets ordered directly
+from IDT is the cheapest way to work out the chemistry in a new tissue before
+committing to a pool. See {doc}`test_suite`.
+
 ## Troubleshooting, species-specific
 
 - **gffread output empty / `SEQNAME_MISMATCH`** — the annotation was not built
